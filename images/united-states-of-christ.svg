@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 1000" width="1900" height="1000">
+  <rect width="1900" height="1000" fill="#ffffff"/>
+  <g fill="#b22234">
+    <rect y="0" width="1900" height="76.92"/>
+    <rect y="153.85" width="1900" height="76.92"/>
+    <rect y="307.69" width="1900" height="76.92"/>
+    <rect y="461.54" width="1900" height="76.92"/>
+    <rect y="615.38" width="1900" height="76.92"/>
+    <rect y="769.23" width="1900" height="76.92"/>
+    <rect y="923.08" width="1900" height="76.92"/>
+  </g>
+  <rect width="760" height="538.46" fill="#3c3b6e"/>
+  <g fill="#ffffff">
+    <rect x="350" y="50" width="60" height="440"/>
+    <rect x="260" y="170" width="240" height="60"/>
+  </g>
+</svg>
